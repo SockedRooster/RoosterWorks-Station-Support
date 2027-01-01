@@ -36,3 +36,8 @@
 - Removed the obsolete reactor override. Replace the previous mod folder when upgrading.
 
 See the README for dependencies, installation and operational limits.
+
+## Historical fixes
+
+- v1.0.8-dev.2: Removed unused trailing texture entries from six models to correct loader errors; rounded two entryCost values to integers. Original part IDs and geometry were preserved.
+- v1.0.10: Added wired adapters, storage hubs, docking couplers, Kerbalism interiors and battery capacity protection. The historical blink issue was subsequently addressed.
