@@ -1,47 +1,56 @@
-# RoosterWorks Station Support v1.0.10
+# RoosterWorks Station Support
 
-- Adds three wired girder adapters linking 1.25, 2.5 and 3.75 m frames, plus a six-way storage hub and docking coupler in each diameter.
-- Adds optional Kerbalism life-support interiors across the straight girder sizes, with oxygen, nitrogen, food and water capacity scaled to the girder.
-- Updates girder joints, wire connections and label orientation. Docking couplers include an integrated battery, a steady approach light and aligned docking control transforms.
-- Protects B9-selected battery capacity during undocking. KRnD upgrades are disabled on the six switchable storage girders and three hubs.
-- Recommends RoosterWorks Station Modules, RoosterWorks Ground Modules, and RoosterWorks Inflatable Fuel Depot in CKAN.
+Build a station around an open truss, add storage or power inside it, then fly each section into place using its docking port. Station Support includes 60 visible parts for Kerbal Space Program 1.12.5.
 
-## Known issue
+## Install
 
-The docking-port light fades out once when Blink is enabled and stays dark. Turning Blink off restores steady illumination.
+1. Close KSP. Install ModuleManager and B9 Part Switch. Check that both are compatible with KSP 1.12.5.
+2. If upgrading, remove the previous RoosterWorksStationSupport folder from GameData. Merging folders can leave obsolete reactor patches behind.
+3. Extract the player ZIP into the KSP directory. The resulting path should be `GameData/RoosterWorksStationSupport/Parts`. Avoid a second GameData folder inside the first.
+4. Start KSP. Search for **RoosterWorks** under Structural and Coupling. For automatic square alignment and top-to-bottom pairing, install Harmony as well.
 
-## Installation
+Back up important saves before upgrading. Existing craft were outside the scope of this release's testing.
 
-Close KSP and replace the existing GameData/RoosterWorksStationSupport folder with the one from the release ZIP. If upgrading from the early expansion tests, move RoosterWorksGirderExpansion and RoosterWorksKerbalismSupport out of GameData. Restart KSP.
+## Choose a frame
 
-Install ModuleManager and B9PartSwitch. The optional life-support interiors also require Kerbalism Default and Community Resource Pack.
+All three families come in 1.25 m, 2.5 m, 3.75 m and 5 m sizes.
 
-For steady docking illumination, turn the approach light on and leave Blink off. If the ring fades out, turn Blink off to restore it.
+| Family | Lengths | Connections |
+| --- | --- | --- |
+| Hexagonal | Medium and Long | Six tapered adapters connect the four diameters |
+| Octagonal | Medium and XL | Round hubs, reducers and round docking ports |
+| Square | Medium and XL, plus Short and Long at 5 m | Four side pads, square hubs, square docking ports, square-to-round adapters and square reducers (3.75 to 2.5 m and 2.5 to 1.25 m) |
 
-## Developer source
+The catalog includes 26 straight girders, 8 six-way hubs, 18 adapters and reducers, and 8 docking ports. Switch between open framing and white or grey armor independently of the interior. For a straight girder or storage hub, choose a service core, battery, mixed battery and monopropellant pack, propellant tanks or xenon storage. Medium LF/Ox girders show separate tanks.
 
-See SOURCE_UPDATE.md for the release baseline and packaging command.
+## Assemble a junction
 
-## License
+Use **4× radial symmetry** on a hub side node with all four sides clear. With Harmony installed, choose **2× radial symmetry** and attach to the top or bottom when both ends are free. Square girders align their faces to round junctions automatically. Square hubs have flat-edged openings on all six faces. Pick up a section to move it or Alt-click on Windows to copy it while keeping its current roll.
 
-Copyright (c) 2026 SockedRooster.
+## Fly and dock
 
-This project uses **dual licensing**:
+1. Fit a port with its docking face exposed. It provides crewless control, target-capable SAS, a small reaction wheel, battery, short-range antenna and monopropellant. Plan a relay link or fit a stronger antenna for distant operations. Stock CommNet settings apply.
+2. Enable vessel RCS and check the port's local RCS setting. While translating, port jets prioritize translation and leave attitude control to reaction wheels and other RCS blocks. Release translation to resume port rotation. Use the approach light or toggle **Approach blink**. Flash period sets the full on/off cycle.
+3. Approach a matching port manually. Square pairs help align to the nearest quarter turn during final capture. The ports do not fly the approach.
+4. An occupied face locks its local jets and switches off its light. Other RCS blocks remain available. Occupied probes enter standby unless one is needed for backup control. A service sleeve appears when docked.
+5. After separation the sleeve retracts, local RCS returns to its previous setting and the light remains off until you turn it on.
 
-- **Art assets:** All `.dds`, `.png`, and `.mu` files are **All Rights Reserved**. You may not redistribute or re-use these assets without express permission from the author.
-- **Everything else:** Original source code, configuration files, documentation, and other non-art files are distributed under the **MIT License**, subject to its terms.
+Small fittings disappear as you zoom out in external flight view and return when you zoom back in. This only affects rendering.
 
-See the full [LICENSE](LICENSE) file for the MIT permission notice, conditions, and warranty disclaimer. Third-party content and dependencies retain their respective licenses; this notice does not grant rights to third-party assets.
+## Optional integrations
 
-## Dependency downloads
+| Install | What it enables |
+| --- | --- |
+| Harmony | Automatic square orientation, paired top/bottom hub placement and editor resource simulation fixes |
+| VAB Organizer | Separate truss families, Truss Hubs, Truss Adapters and Docking Ports |
+| SystemHeat and Community Resource Pack | Fission Power on 25 eligible girders. The six 1.25 m reactors have integrated cooling. Fit external radiators on larger units and check that they share the reactor's heat loop. |
+| Kerbalism with the Default profile and Community Resource Pack | Life support on 26 girders and one combined carbon dioxide, ammonia, hydrogen and nitrogen option on 34 girders and hubs |
+| KRnD | Storage parts are excluded from upgrades to protect switchable resource capacity |
 
-Install required dependencies separately before using this mod. Optional and feature-specific dependencies are only needed for the indicated integrations. CKAN can manage dependencies when available.
+Near Future Electrical is optional. Reactor models and materials are included. Station Modules, Ground Modules and Inflatable Fuel Depot are companion packs and install separately.
 
-| Dependency | Use |
-|---|---|
-| [ModuleManager](https://github.com/sarbian/ModuleManager/releases) | Required |
-| [B9 Part Switch](https://github.com/blowfishpro/B9PartSwitch/releases) | Required |
-| [Kerbalism](https://github.com/Kerbalism/Kerbalism/releases) | Optional life-support integration |
-| [Community Resource Pack](https://github.com/BobPalmer/CommunityResourcePack) | For optional Kerbalism integration |
+## Support and licensing
 
-Third-party mods remain the property of their respective authors and are distributed under their own licenses. Follow their installation instructions and use versions compatible with your KSP installation.
+Report issues in the [issue tracker](https://github.com/SockedRooster/RoosterWorks-Station-Support/issues). Include the part size, selected variants, steps to reproduce, mod versions and KSP.log.
+
+© 2026 SockedRooster. All .mu, .png and .dds assets are All Rights Reserved. Redistribution or reuse requires express permission. All other files are MIT licensed. See [LICENSE](LICENSE).

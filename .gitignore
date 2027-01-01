@@ -1,10 +1,5 @@
-.build-deps/
 __pycache__/
-*.py[cod]
-*.blend1
-*.blend2
-*.log
-.DS_Store
-Thumbs.db
-/dist/
-*.zip
+*.pyc
+Source/GameData/
+Source/PortRCS/GameData/
+Source/*.zip

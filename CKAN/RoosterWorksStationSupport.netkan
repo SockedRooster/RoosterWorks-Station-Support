@@ -2,9 +2,9 @@
   "spec_version": "v1.4",
   "identifier": "RoosterWorksStationSupport",
   "name": "RoosterWorks Station Support",
-  "abstract": "Modular station girders, storage hubs, diameter adapters and illuminated docking couplers for 1.25, 2.5 and 3.75 m stacks.",
+  "abstract": "Station trusses, six-way hubs, adapters and crewless docking ports with RCS in 1.25 m through 5 m sizes.",
   "author": "SockedRooster",
-  "license": "MIT",
+  "license": "restricted",
   "$kref": "#/ckan/github/SockedRooster/RoosterWorks-Station-Support/asset_match/^RoosterWorks-Station-Support-v[0-9]+[.][0-9]+[.][0-9]+[.]zip$",
   "x_netkan_version_edit": {
     "find": "^[vV](?<version>.*)$",
@@ -41,6 +41,26 @@
     },
     {
       "name": "InflataDepot"
+    },
+    {
+      "name": "Harmony2"
+    }
+  ],
+  "suggests": [
+    {
+      "name": "VABOrganizer"
+    },
+    {
+      "name": "SystemHeat"
+    },
+    {
+      "name": "CommunityResourcePack"
+    },
+    {
+      "name": "Kerbalism"
+    },
+    {
+      "name": "Kerbalism-Config-Default"
     }
   ]
 }
