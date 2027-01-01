@@ -13,3 +13,7 @@ python verify.py
 ```
 
 The new ZIP is written under Source. Use a fresh working directory for each build. Compiler timestamps and compression may differ. The build does not deploy to KSP. The separate editor test also needs Harmony and the .NET SDK.
+
+## Packaging the committed runtime
+
+Run `python Tools/package_release.py` from the repository root to package the verified runtime directly. Historical development scripts and previews can be recovered from Git history; older visual-review checks may require those previews.
